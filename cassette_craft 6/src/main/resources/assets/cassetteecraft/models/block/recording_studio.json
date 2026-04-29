@@ -1,0 +1,12 @@
+{
+  "parent": "minecraft:block/cube",
+  "textures": {
+    "down": "cassetteecraft:block/recording_studio_bottom",
+    "up": "cassetteecraft:block/recording_studio_top",
+    "north": "cassetteecraft:block/recording_studio_front",
+    "south": "cassetteecraft:block/recording_studio_side",
+    "east": "cassetteecraft:block/recording_studio_side",
+    "west": "cassetteecraft:block/recording_studio_side",
+    "particle": "cassetteecraft:block/recording_studio_front"
+  }
+}

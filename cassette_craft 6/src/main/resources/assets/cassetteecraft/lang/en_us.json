@@ -1,0 +1,15 @@
+{
+  "itemGroup.cassetteecraft": "CassetteCraft",
+
+  "block.cassetteecraft.recording_studio": "Recording Studio",
+  "block.cassetteecraft.cassette_duplicator": "Cassette Duplicator",
+  "block.cassetteecraft.cassette_player": "Cassette Player",
+
+  "item.cassetteecraft.custom_music_disk": "Custom Music Disk",
+  "item.cassetteecraft.cassette_tape": "Cassette Tape",
+  "item.cassetteecraft.blank_cassette": "Blank Cassette",
+  "item.cassetteecraft.walkman": "Walkman",
+
+  "screen.cassetteecraft.recording_studio": "Recording Studio",
+  "screen.cassetteecraft.cassette_duplicator": "Cassette Duplicator"
+}

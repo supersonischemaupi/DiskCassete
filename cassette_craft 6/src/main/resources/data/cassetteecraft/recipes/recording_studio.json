@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "IRI",
+    "WNW",
+    "PPP"
+  ],
+  "key": {
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" },
+    "W": { "item": "minecraft:oak_planks" },
+    "N": { "item": "minecraft:note_block" },
+    "P": { "item": "minecraft:stone" }
+  },
+  "result": {
+    "id": "cassetteecraft:recording_studio",
+    "count": 1
+  }
+}

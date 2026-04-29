@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "WNW",
+    "IRI",
+    "PPP"
+  ],
+  "key": {
+    "W": { "item": "minecraft:oak_planks" },
+    "N": { "item": "minecraft:note_block" },
+    "I": { "item": "minecraft:iron_ingot" },
+    "R": { "item": "minecraft:redstone" },
+    "P": { "item": "minecraft:stone" }
+  },
+  "result": {
+    "id": "cassetteecraft:cassette_player",
+    "count": 1
+  }
+}
